@@ -1,0 +1,49 @@
+{
+  "homepage": {
+    "sh": 900,
+    "ch": 900,
+    "sw": 1440,
+    "cw": 1440
+  },
+  "mobileHomepage": {
+    "sw": 390,
+    "cw": 390
+  },
+  "graphListScroll": {
+    "overflow": "visible",
+    "maxHeight": "none",
+    "scrollHeight": 2512,
+    "clientHeight": 2512
+  },
+  "graphLabelColor": "rgb(23, 36, 61)",
+  "baselineSnapshotImmutable": true,
+  "provenanceInspector": "original quote + later reply both visible",
+  "mobileWorkspace": {
+    "sw": 390,
+    "cw": 390
+  },
+  "driftCounters": [
+    "3",
+    "1",
+    "1",
+    "1",
+    "0"
+  ],
+  "projectTitle": "Restaurant website",
+  "labelNodes": 40,
+  "graphHealth": "Graph health\n14 scope dependencies · 40 source links",
+  "graphConnections": "14 visible scope connections",
+  "simulationPlans": [
+    "Manual enquiry with staff confirmation",
+    "Live availability with immediate confirmation"
+  ],
+  "replyProposals": 1,
+  "replySupersededPlan": true,
+  "baselineWarnings": "Approval gap before freezing\n2 unresolved decisions · 28 stated requirements not approved.\nHosting provider · Website maintenance responsibility · Mobile and desktop compatibility · Public menu content · Public menu descriptions · Public menu prices · Public allergen information · Reservation contact name · Reservation party size · Reservation date · Reservation time · Reservation email address · Website launch deadline · Payment at collection · Existing WordPress platform · Existing WordPress a",
+  "driftProposalCount": 6,
+  "acceptedChangeOrder": "CHANGE ORDER DRAFT\nBaseline: V1\nGenerated: Dec 19, 2026, 12:50 PM\n\nACCEPTED CHANGES COMPARED WITH V1\nADDED: Private Dining page — Please add a Private Dining page and a dietary preference field to the reservation form.\nADDED: Reservation dietary preference field — The reservation form must collect the customer’s dietary preferences.\nADDED: Staff can manage reservation dietary preferences — Staff must be able to view and manage dietary preferences for each reservation.\nDEFERRED TO FUTURE RELEASE: Customer loyalty accounts — Loyalty accounts may be considered for a future release, not the current release.\nPARTIAL EXCLUSION REVERSAL: Online payments (exception added; remaining exclusion retained)\nBefore: Online payments is excluded from the current release.\nAfter: Online payments remain excluded except for refundable reservation deposits for table reservations.\nPARTIAL EXCLUSION REVERSAL: Reservation deposit (excluded → stated)\nBefore: Reservation deposits is excluded from the current release.\nAfter: A refundable ₹500 reservation deposit may be collected for table reservations only.\n\n\nOPEN DECISIONS NOT YET RESOLVED\n- Hosting provider: Responsibility for hosting has not been decided.\n- Website maintenance responsibility: Responsibility for website maintenance has not been decided.\n\nPENDING PROPOSALS (NOT ACCEPTED)\n- None.\n\nProposals not accepted by you are excluded. Client-requested future-release items are listed separately as deferrals. This is a scope-change record, not a legally binding contract.",
+  "receiptDownload": "passed",
+  "changeOrderDownload": "passed",
+  "printActions": 2,
+  "jsErrors": []
+}

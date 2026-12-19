@@ -1,0 +1,17 @@
+{
+  "name": "briefready",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Local-first evidence-backed project scope control with a seven-stage workflow.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node backend/server.mjs",
+    "start": "node backend/server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check backend/server.mjs && node --check backend/health.js && node --check api/health.js && node --check netlify/functions/health.mjs && node --check scripts/build.mjs && node --check frontend/src/app.js && node --check frontend/src/engine/extract.js && node --check frontend/src/engine/reconcile.js && node --check frontend/src/engine/simulate.js && node --check frontend/src/engine/relationships.js && node --check frontend/src/engine/baseline.js && node --check frontend/src/engine/change-order.js && node --check frontend/src/engine/utils.js && node --check frontend/src/state/store.js"
+  }
+}
